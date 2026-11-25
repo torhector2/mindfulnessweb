@@ -14,6 +14,7 @@
 - Silent meditation timer with bells.
 - Mood diary before and after each session, with a weekly view; stored in the user's iCloud.
 - Works offline for downloaded sessions; home screen widgets; optional Apple Health minutes.
+- A wellbeing app, not a medical or psychological treatment: as the app itself says, it does not replace professional medical advice, diagnosis or treatment.
 - App languages (10): Spanish, English, German, French, Italian, Russian, Japanese, Korean, Simplified Chinese, Traditional Chinese.
 
 ## Links

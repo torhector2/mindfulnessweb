@@ -605,3 +605,7 @@ p { text-wrap: pretty; }
 .cierre-linea { margin-top: 22px; }
 .nota, .confianza { letter-spacing: -.003em; }
 .fila figcaption span { line-height: 1.45; }
+
+/* Single switch for «Pro de por vida» (Hector, 25 Nov): hidden until the lifetime purchase is on sale.
+   Delete this rule that day and the line shows on every page that has it. */
+[data-pro-de-por-vida] { display: none !important; }

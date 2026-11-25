@@ -197,7 +197,7 @@
       <div class="descarga">
         <a class="placa" href="https://apps.apple.com/es/app/id572966485"><img src="/assets/app-store-es.svg" width="157" height="52" alt="Consíguelo en el App Store"></a>
         <p class="nota">Gratis para empezar · Sin crear cuenta · iPhone y iPad</p>
-        <p class="confianza">Contigo desde 2012 · 4,5 <span class="estrella" aria-hidden="true">★</span><span class="oculto"> estrellas</span> en la App Store</p>
+        <p class="confianza"><span data-anos-desde="2012">Contigo desde 2012</span> · 4,5 <span class="estrella" aria-hidden="true">★</span><span class="oculto"> estrellas</span> en la App Store</p>
       </div>
     </div>
     <div class="bloque__fotos">
@@ -432,7 +432,9 @@
         <h3 class="subtitulo">Con Mindfulness Pro</h3>
         <p class="entrada" style="margin-top:6px">Lo tienes todo: las 112 sesiones guiadas, las 10 colecciones en todas sus duraciones, los 12 programas, las 61 técnicas, los 11 ejercicios sin voz y el diario sin límite.</p>
         <p class="entrada">El precio lo ves en la App Store antes de decidir. La compra la gestiona Apple. Cancelas cuando quieras desde los Ajustes de tu iPhone. Si ya compraste en una versión anterior, sigue siendo tuyo.</p>
-        <!-- Lifetime-purchase line: not published until Hector decides (money). Text in fable-contenido.md, block 10, decision 1. -->
+        <!-- Lifetime purchase (Hector, 25 Nov: yes, if it is on sale the day the site goes out). Hidden by the single
+             switch in /assets/sitio.css ([data-pro-de-por-vida]); delete that rule the day the purchase is on sale. -->
+        <p class="entrada" data-pro-de-por-vida>¿No quieres otra suscripción? También puedes tener Pro de por vida, en un solo pago.</p>
       </div>
       <div>
         <ul class="lista">
@@ -470,7 +472,7 @@
         <a class="placa" href="https://apps.apple.com/es/app/id572966485"><img src="/assets/app-store-es.svg" width="157" height="52" alt="Consíguelo en el App Store" loading="lazy"></a>
         <div class="qr"><img src="/assets/qr-app-store.svg" width="112" height="112" alt="Código QR para descargar Mindfulness en el App Store" loading="lazy"><span>Apunta con la cámara del iPhone</span></div>
       </div>
-      <p class="confianza" style="margin:0">Contigo desde 2012 · 4,5 <span class="estrella" aria-hidden="true">★</span><span class="oculto"> estrellas</span> en la App Store</p>
+      <p class="confianza" style="margin:0"><span data-anos-desde="2012">Contigo desde 2012</span> · 4,5 <span class="estrella" aria-hidden="true">★</span><span class="oculto"> estrellas</span> en la App Store</p>
     </div>
     <div style="height:clamp(48px,6vw,96px)"></div>
   </div>
@@ -502,6 +504,12 @@
   var m = String(new Date().getMonth() + 1);
   document.querySelectorAll('[data-meses]').forEach(function (e) {
     if (e.getAttribute('data-meses').split(' ').indexOf(m) > -1) e.hidden = false;
+  });
+  // «14 años contigo»: the years since the first version (8 Dec 2012), as the current year minus 2012
+  // (Hector, 25 Nov). Without JavaScript the text stays «Contigo desde 2012».
+  var anos = new Date().getFullYear() - 2012;
+  if (anos > 1) document.querySelectorAll('[data-anos-desde]').forEach(function (e) {
+    e.textContent = anos + ' años contigo';
   });
 })();
 </script>
