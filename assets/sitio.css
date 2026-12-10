@@ -705,3 +705,24 @@ p { text-wrap: pretty; }
 .termino__app { font-size: 1rem !important; color: var(--gris) !important; }
 .comparar--2 thead th:first-child { width: 34%; }
 .comparar--2 tbody th { width: auto; }
+
+/* ---------- Tablets, 640–899px (landing review, 10 Dec) ----------
+   The text-only blocks and the questions take the same 36rem centred column as the blocks with a phone,
+   so every left edge lines up; from 720px the three phones fit in one row and stop being a carousel. */
+@media (min-width: 640px) and (max-width: 899px) {
+  .texto-solo .columnas, .preguntas { max-width: 36rem; margin-left: auto; margin-right: auto; }
+}
+@media (min-width: 720px) and (max-width: 899px) {
+  .fila {
+    --cap: min(29vw, 250px);
+    justify-content: center; gap: 16px;
+    overflow: visible; padding: 0; margin: 0; width: 100%;
+  }
+  .fila .tel { --w: min(29vw, 250px); }
+}
+/* Phones side by side: «Mañana», «Tarde» and «Noche» start on the same line even when one caption wraps more */
+@media (min-width: 720px) {
+  .fila { align-items: stretch; }
+  .fila:not(.fila--dos) figure { grid-template-rows: 1fr auto; }
+  .fila figcaption { align-self: start; }
+}
