@@ -84,4 +84,16 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/temporizador-de-meditacion/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/temporizador-de-meditacion/"/>
   </url>
+  <url>
+    <loc>https://www.zmeditations.com/es/respira-un-minuto/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/respira-un-minuto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/respira-un-minuto/"/>
+  </url>
+  <url>
+    <loc>https://www.zmeditations.com/es/temporizador-de-respiracion/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/temporizador-de-respiracion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/temporizador-de-respiracion/"/>
+  </url>
 </urlset>

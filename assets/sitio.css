@@ -695,3 +695,5 @@ p { text-wrap: pretty; }
 @media (prefers-reduced-motion: reduce) { .tempo__arco { transition: none; } }
 .titular b.nw, .prosa .nw { white-space: nowrap; }
 .articulo .firma + .guia { margin-top: 28px; margin-bottom: 8px; }
+.tempo[hidden] { display: none; }
+.ritmos + .guia { margin-top: 24px; }
