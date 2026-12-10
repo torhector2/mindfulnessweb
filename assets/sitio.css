@@ -657,3 +657,41 @@ p { text-wrap: pretty; }
 .indice a span { display: block; margin-top: 4px; }
 /* Narrow phones: a long accent phrase in a topic title may wrap (it was clipped at 360 px on the sleep page) */
 @media (max-width: 400px) { .titular--tema b { white-space: normal; } }
+
+/* ---------- Breathing guide's optional tone, and the meditation timer (/es/temporizador-de-meditacion/) ---------- */
+.guia__tono { display: flex; gap: 10px; align-items: center; min-height: 44px; color: var(--texto); font-size: .9375rem; cursor: pointer; }
+.guia__tono[hidden] { display: none; }
+.guia__tono input { width: 20px; height: 20px; margin: 0; accent-color: var(--azul); }
+.tempo {
+  margin: 28px 0 0; padding: 22px clamp(16px, 4vw, 28px) 26px; border-radius: 22px; display: grid; gap: 20px;
+  background: var(--tarjeta); box-shadow: 0 10px 26px rgba(28, 35, 51, .08);
+}
+.chips { border: 0; margin: 0; padding: 0; min-width: 0; }
+.chips legend { padding: 0; margin-bottom: 10px; font-weight: 700; color: var(--tinta); }
+.chips__lista { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { position: relative; display: block; }
+.chip input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.chip span {
+  display: flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px;
+  border: 1.5px solid var(--raya); background: var(--fondo); color: var(--tinta); font-weight: 600; white-space: nowrap;
+}
+.chip input:checked + span { background: var(--azul); border-color: var(--azul); color: var(--tarjeta); }
+.chip input:focus-visible + span { outline: 3px solid var(--azul); outline-offset: 2px; }
+.chips:disabled .chip span { opacity: .55; }
+.chips:disabled .chip input:checked + span { opacity: 1; }
+.tempo__reloj { position: relative; width: min(58vw, 230px); aspect-ratio: 1; margin: 4px auto 0; display: grid; place-content: center; text-align: center; }
+.tempo__reloj svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+.tempo__pista { fill: none; stroke: var(--raya); stroke-width: 3.5; }
+.tempo__arco { fill: none; stroke: var(--azul); stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 282.74; transition: stroke-dashoffset .3s linear; }
+.tempo__tiempo { margin: 0; font-size: clamp(2.75rem, 2.2rem + 2.4vw, 3.5rem); font-weight: 800; letter-spacing: -.02em; line-height: 1; color: var(--tinta); font-variant-numeric: tabular-nums; }
+.tempo__sub { margin: 8px auto 0; color: var(--gris); font-size: .9375rem; max-width: 10em; }
+.tempo__botones { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.tempo:not(.tempo--listo) .tempo__botones { display: none; }
+.boton-sec {
+  font: inherit; font-weight: 650; min-height: 44px; padding: 10px 22px; border-radius: 999px;
+  border: 1.5px solid var(--raya); background: transparent; color: var(--tinta); cursor: pointer;
+}
+.tempo__pantalla, .tempo__regla { margin: 0; color: var(--gris); font-size: .9375rem; text-align: center; }
+@media (prefers-reduced-motion: reduce) { .tempo__arco { transition: none; } }
+.titular b.nw, .prosa .nw { white-space: nowrap; }
+.articulo .firma + .guia { margin-top: 28px; margin-bottom: 8px; }
