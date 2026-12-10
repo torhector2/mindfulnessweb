@@ -36,4 +36,40 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/meditacion-para-dormir/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/meditacion-para-dormir/"/>
   </url>
+  <url>
+    <loc>https://www.zmeditations.com/es/guias/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/guias/"/>
+  </url>
+  <url>
+    <loc>https://www.zmeditations.com/es/como-empezar-a-meditar/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/como-empezar-a-meditar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/como-empezar-a-meditar/"/>
+  </url>
+  <url>
+    <loc>https://www.zmeditations.com/es/respiracion-4-7-8-o-cuadrada/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/respiracion-4-7-8-o-cuadrada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/respiracion-4-7-8-o-cuadrada/"/>
+  </url>
+  <url>
+    <loc>https://www.zmeditations.com/es/que-escuchar-para-dormir/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/que-escuchar-para-dormir/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/que-escuchar-para-dormir/"/>
+  </url>
+  <url>
+    <loc>https://www.zmeditations.com/es/meditacion-para-la-ansiedad/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/meditacion-para-la-ansiedad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/meditacion-para-la-ansiedad/"/>
+  </url>
+  <url>
+    <loc>https://www.zmeditations.com/es/programa-serie-o-sesion/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/programa-serie-o-sesion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/programa-serie-o-sesion/"/>
+  </url>
 </urlset>

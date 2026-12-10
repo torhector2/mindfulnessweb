@@ -609,3 +609,51 @@ p { text-wrap: pretty; }
 /* Single switch for «Pro de por vida» (Hector, 25 Nov): hidden until the lifetime purchase is on sale.
    Delete this rule that day and the line shows on every page that has it. */
 [data-pro-de-por-vida] { display: none !important; }
+
+/* ---------- Guides (articles): breadcrumb, byline, summary card, comparison table, sources, notice ---------- */
+.migas { margin: 0 0 14px; font-size: .9375rem; color: var(--gris); }
+.migas a { color: inherit; }
+.articulo .titular b { white-space: normal; }
+.firma { margin-top: 18px !important; font-size: .9375rem; line-height: 1.5; color: var(--gris) !important; }
+.resumen {
+  margin: 28px 0 0; padding: 18px 20px 20px; border-radius: 18px;
+  background: var(--tarjeta); box-shadow: 0 10px 26px rgba(28, 35, 51, .08);
+}
+.resumen h2 { font-size: 1.125rem !important; letter-spacing: -.01em !important; margin: 0 0 6px !important; }
+.resumen ul { margin: 0; }
+.aviso {
+  margin: 24px 0 0 !important; padding: 14px 18px; border-radius: 14px;
+  background: var(--tarjeta); border-left: 4px solid var(--ambar);
+  font-size: 1rem; line-height: 1.55;
+}
+.tabla { margin: 18px 0 0; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.comparar { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 1rem; line-height: 1.4; }
+.comparar caption { text-align: left; color: var(--gris); font-size: .9375rem; padding-bottom: 8px; }
+.comparar th, .comparar td {
+  text-align: left; vertical-align: top; padding: 10px 10px 10px 0;
+  border-bottom: 1px solid var(--raya); overflow-wrap: break-word; hyphens: auto; color: var(--texto);
+}
+.comparar thead th { color: var(--tinta); font-weight: 750; border-bottom: 2px solid var(--raya); }
+.comparar tbody th { font-weight: 650; color: var(--tinta); width: 30%; }
+@media (max-width: 480px) { .comparar { font-size: .9375rem; } .comparar th, .comparar td { padding-right: 8px; } }
+.comparar--4 tbody th { width: 21%; }
+@media (max-width: 480px) { .comparar--4 { font-size: .875rem; } }
+.fuentes { margin: 10px 0 0; padding-left: 1.5em; font-size: .9375rem; line-height: 1.5; }
+.fuentes li { margin: 8px 0; color: var(--gris); overflow-wrap: anywhere; }
+.cita { font-size: .8em; font-weight: 650; text-decoration: none; padding: 0 1px; }
+.guias-par { display: grid; gap: 8px; width: 100%; margin-top: 28px; }
+.guias-par .guia { margin-bottom: 20px; }
+.guias-par .guia__aro { width: min(64vw, 250px); }
+@media (min-width: 640px) { .guias-par { grid-template-columns: 1fr 1fr; } }
+.indice { list-style: none; padding: 0 !important; margin: 14px 0 0; display: grid; gap: 12px; }
+.indice li { padding: 0 !important; margin: 0; }
+.indice li::before { content: none !important; }
+.indice a {
+  display: block; padding: 16px 18px; border-radius: 18px; text-decoration: none;
+  background: var(--tarjeta); box-shadow: 0 10px 26px rgba(28, 35, 51, .08); color: var(--texto);
+}
+.indice a strong { display: block; color: var(--enlace); font-size: 1.125rem; letter-spacing: -.01em; }
+.indice a:hover strong { text-decoration: underline; }
+.indice a span { display: block; margin-top: 4px; }
+/* Narrow phones: a long accent phrase in a topic title may wrap (it was clipped at 360 px on the sleep page) */
+@media (max-width: 400px) { .titular--tema b { white-space: normal; } }
