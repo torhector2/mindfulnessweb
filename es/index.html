@@ -212,18 +212,18 @@
           var h = new Date().getHours();
           var n = h >= 6 && h < 13 ? 'manana' : h >= 13 && h < 20 ? 'tarde' : 'noche';
           var alt = {
-            manana: 'Pantalla de Inicio de Mindfulness por la mañana: una persona de espaldas mirando una montaña y la sesión «Despierta con calma», de 10 minutos',
-            tarde: 'Pantalla de Inicio de Mindfulness por la tarde: una persona de espaldas frente a un valle al sol y la sesión «Afloja los hombros», de 5 minutos',
-            noche: 'Pantalla de Inicio de Mindfulness por la noche, con la sesión «Dejarse llevar» y los sonidos para dormir: lluvia, bosque, océano y fuego'
+            manana: 'Pantalla de Inicio de Mindfulness por la mañana: un chico con camisa de cuadros y gorra, de espaldas frente a las montañas nevadas, y la sesión «Despierta con calma», de 10 minutos',
+            tarde: 'Pantalla de Inicio de Mindfulness por la tarde: un chico con camisa de cuadros y gorra, de espaldas frente a las montañas nevadas, y la sesión «Afloja los hombros», de 5 minutos',
+            noche: 'Pantalla de Inicio de Mindfulness por la noche: un chico con camisa de cuadros y gorra mira las montañas bajo la luz azul de la noche, con la sesión «Dejarse llevar» y los sonidos para dormir: lluvia, bosque, océano y fuego'
           }[n];
           var hh = 760;
-          var p = '/assets/img/' + n;
+          var p = '/assets/img/heroe-' + n;
           document.currentScript.insertAdjacentHTML('afterend',
             '<picture><source type="image/avif" srcset="' + p + '-390.avif 390w, ' + p + '-720.avif 720w" sizes="(min-width: 900px) 378px, 66vw">' +
             '<img src="' + p + '-390.webp" srcset="' + p + '-390.webp 390w, ' + p + '-720.webp 720w" sizes="(min-width: 900px) 378px, 66vw" width="390" height="' + hh + '" alt="' + alt + '" fetchpriority="high"></picture>');
         })();
         </script>
-        <noscript><picture><source type="image/avif" srcset="/assets/img/manana-390.avif 390w, /assets/img/manana-720.avif 720w" sizes="(min-width: 900px) 378px, 66vw"><img src="/assets/img/manana-390.webp" srcset="/assets/img/manana-390.webp 390w, /assets/img/manana-720.webp 720w" sizes="(min-width: 900px) 378px, 66vw" width="390" height="760" alt="Pantalla de Inicio de Mindfulness por la mañana: una persona de espaldas mirando una montaña y la sesión «Despierta con calma», de 10 minutos"></picture></noscript>
+        <noscript><picture><source type="image/avif" srcset="/assets/img/heroe-manana-390.avif 390w, /assets/img/heroe-manana-720.avif 720w" sizes="(min-width: 900px) 378px, 66vw"><img src="/assets/img/heroe-manana-390.webp" srcset="/assets/img/heroe-manana-390.webp 390w, /assets/img/heroe-manana-720.webp 720w" sizes="(min-width: 900px) 378px, 66vw" width="390" height="760" alt="Pantalla de Inicio de Mindfulness por la mañana: un chico con camisa de cuadros y gorra, de espaldas frente a las montañas nevadas, y la sesión «Despierta con calma», de 10 minutos"></picture></noscript>
       </div>
     </div>
   </div>
