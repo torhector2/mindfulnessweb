@@ -12,6 +12,7 @@
 - Exercises without voice, including breathing that follows a circle: 4-7-8, box breathing (4-4-4-4) and 5-5. The free course "Fundamentos de la respiración" (5 lessons) teaches 4-7-8 (lesson 3) and box breathing (lesson 4).
 - Silent meditation timer with bells.
 - Mood diary before and after each session, with a weekly view; stored in the user's iCloud.
+- The diary is free up to 3 entries a day; after an anxious or low mood it suggests a session, a collection and a technique taken from a fixed hand-made table per emotion (it does not adapt to the user).
 - Works offline for downloaded sessions; home screen widgets; optional Apple Health minutes.
 - A wellbeing app, not a medical or psychological treatment: as the app itself says, it does not replace professional medical advice, diagnosis or treatment.
 - App languages (10): Spanish, English, German, French, Italian, Russian, Japanese, Korean, Simplified Chinese, Traditional Chinese.
@@ -38,6 +39,8 @@
 - [Respiración 4-7-8 o cuadrada](https://www.zmeditations.com/es/respiracion-4-7-8-o-cuadrada/): 4-7-8 vs box breathing side by side (rhythm, pauses, when to use each, what studies do and do not show), with both breathing guides on the page
 - [Qué escuchar para dormir](https://www.zmeditations.com/es/que-escuchar-para-dormir/): guided voice, background sound or silence for sleep: how to choose and set it up
 - [Meditación para la ansiedad](https://www.zmeditations.com/es/meditacion-para-la-ansiedad/): what meditation can and cannot do for anxiety, three short practices, when to seek help; not medical advice
+- [El Diario de la app](https://www.zmeditations.com/es/diario/): how the app's mood diary works (one word and how much, the week, calendar and history), what is free (up to 3 entries a day) and what needs Pro (note, context, all words, full insights, CSV/PDF export); after saving an anxious or low mood it suggests up to one session, one collection and one technique from a fixed hand-made table per emotion, and nothing after a calm or happy mood
+- [Diario de emociones](https://www.zmeditations.com/es/diario-de-emociones/): emotional journaling guide: what it is, what studies do and do not show (expressive writing has a small positive effect; affect labelling; gratitude journaling is modest and mixed), how to start in two minutes, common mistakes, when to talk to someone; not medical advice
 - [Programa, serie o sesión](https://www.zmeditations.com/es/programa-serie-o-sesion/): what a program, a series and a single session are in the app, and why following an order helps
 - [Glosario de meditación](https://www.zmeditations.com/es/glosario/): one-paragraph definitions (mindfulness, body scan, loving-kindness/metta, coherent breathing, labeling, mantra/so hum, RAIN, progressive muscle relaxation, visualization…), each with where to practise it in the app
 - [Novedades de Mindfulness 6.0](https://www.zmeditations.com/es/novedades/): what is new in version 6.0 and where everything moved for existing users (Favorites, «Sigue donde lo dejaste», Sin voz, Diario, Progreso), Siri phrases

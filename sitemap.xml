@@ -120,4 +120,16 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/empezar-el-ano-meditando/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/empezar-el-ano-meditando/"/>
   </url>
+  <url>
+    <loc>https://www.zmeditations.com/es/diario/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/diario/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/diario/"/>
+  </url>
+  <url>
+    <loc>https://www.zmeditations.com/es/diario-de-emociones/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/diario-de-emociones/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/diario-de-emociones/"/>
+  </url>
 </urlset>
