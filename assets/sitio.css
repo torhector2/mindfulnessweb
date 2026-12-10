@@ -726,3 +726,43 @@ p { text-wrap: pretty; }
   .fila:not(.fila--dos) figure { grid-template-rows: 1fr auto; }
   .fila figcaption { align-self: start; }
 }
+
+/* ---------- Home only: warm light (proposal B, chosen 10 Dec) ----------
+   Cream to peach instead of cream to lavender, a sun glow behind the hero phone and the highlighted words in terracotta.
+   Scoped to body.inicio so guides and tools keep their own look; buttons and links stay app blue. */
+.inicio {
+  --tierra: #a8420f;
+  --melocoton: #fdebd9;
+  --melocoton-2: #f8e3cf;
+  --bloque: linear-gradient(180deg, var(--crema) 0%, var(--melocoton) 58%, var(--melocoton-2) 100%);
+  --bloque-texto: linear-gradient(180deg, var(--melocoton-2) 0%, var(--melocoton) 40%, var(--crema) 100%);
+}
+.inicio .portada { background:
+  radial-gradient(72% 46% at 50% 92%, rgba(255, 170, 84, .50), rgba(255, 170, 84, 0) 72%),
+  linear-gradient(180deg, #fbf2e8 0%, #fdebd9 52%, #f8dcc2 100%); }
+.inicio .titular b, .inicio .prosa--tema h2 b { color: var(--tierra); }
+.inicio .bloque--dormir .titular b { color: #fff; }
+.inicio .puntos li::before { background: var(--tierra); }
+.inicio .bloque--dormir .puntos li::before { background: var(--noche-azul); }
+.descarga__fila { display: flex; align-items: center; gap: 26px; }
+@media (min-width: 900px) {
+  .inicio .portada { background:
+    radial-gradient(38% 62% at 76% 66%, rgba(255, 166, 77, .58), rgba(255, 166, 77, 0) 72%),
+    linear-gradient(180deg, #fbf2e8 0%, #fdebd9 52%, #f8dcc2 100%); }
+  .inicio .portada .bloque__texto { padding-bottom: clamp(56px, 6vw, 96px); }
+}
+@media (prefers-color-scheme: dark) {
+  .inicio {
+    --tierra: #ffb783;
+    --bloque: linear-gradient(180deg, #182049 0%, #1f2150 60%, #272448 100%);
+    --bloque-texto: linear-gradient(180deg, #272448 0%, #1f2150 45%, #182049 100%);
+  }
+  .inicio .portada { background:
+    radial-gradient(72% 46% at 50% 94%, rgba(236, 136, 70, .34), rgba(236, 136, 70, 0) 72%),
+    linear-gradient(180deg, #182049 0%, #221f47 60%, #2d2242 100%); }
+}
+@media (prefers-color-scheme: dark) and (min-width: 900px) {
+  .inicio .portada { background:
+    radial-gradient(38% 62% at 76% 68%, rgba(236, 136, 70, .36), rgba(236, 136, 70, 0) 72%),
+    linear-gradient(180deg, #182049 0%, #221f47 60%, #2d2242 100%); }
+}
