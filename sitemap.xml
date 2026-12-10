@@ -96,4 +96,16 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/temporizador-de-respiracion/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/temporizador-de-respiracion/"/>
   </url>
+  <url>
+    <loc>https://www.zmeditations.com/es/glosario/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/glosario/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/glosario/"/>
+  </url>
+  <url>
+    <loc>https://www.zmeditations.com/es/novedades/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.zmeditations.com/es/novedades/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.zmeditations.com/es/novedades/"/>
+  </url>
 </urlset>

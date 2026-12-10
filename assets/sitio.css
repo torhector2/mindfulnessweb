@@ -697,3 +697,9 @@ p { text-wrap: pretty; }
 .articulo .firma + .guia { margin-top: 28px; margin-bottom: 8px; }
 .tempo[hidden] { display: none; }
 .ritmos + .guia { margin-top: 24px; }
+/* Glossary: one card per term, linkable by its id */
+.glosario__indice { margin-top: 24px !important; font-size: .9375rem; line-height: 1.9; color: var(--gris) !important; }
+.termino { margin-top: 18px; padding: 4px 20px 16px; border-radius: 18px; background: var(--tarjeta); box-shadow: 0 10px 26px rgba(28, 35, 51, .08); scroll-margin-top: 90px; }
+.termino h2 { font-size: 1.25rem !important; letter-spacing: -.01em !important; }
+.termino__otros { font-weight: 500; color: var(--gris); font-size: .9em; }
+.termino__app { font-size: 1rem !important; color: var(--gris) !important; }
