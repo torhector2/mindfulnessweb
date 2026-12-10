@@ -703,3 +703,5 @@ p { text-wrap: pretty; }
 .termino h2 { font-size: 1.25rem !important; letter-spacing: -.01em !important; }
 .termino__otros { font-weight: 500; color: var(--gris); font-size: .9em; }
 .termino__app { font-size: 1rem !important; color: var(--gris) !important; }
+.comparar--2 thead th:first-child { width: 34%; }
+.comparar--2 tbody th { width: auto; }
