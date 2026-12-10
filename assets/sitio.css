@@ -229,7 +229,6 @@ section[id] { scroll-margin-top: 56px; }
   container-type: inline-size;
   position: relative;
   width: var(--w);
-  aspect-ratio: 1170 / var(--alto);
   margin: 0 auto;
   padding: 11px 11px 0;
   background: var(--marco);
@@ -244,8 +243,11 @@ section[id] { scroll-margin-top: 56px; }
   transform: translateX(-50%);
   background: #000; border-radius: 99px;
 }
+/* The screen, not the frame, carries the aspect ratio. With the ratio on the frame, the 11px bezel made the
+   screen narrower than the capture, so `cover` cut its sides and the app's buttons touched the bezel.
+   --alto (in 1170-wide capture pixels) never exceeds the capture's own height, so only the bottom is cut. */
 .tel picture, .tel > img {
-  display: block; height: 100%; overflow: hidden;
+  display: block; aspect-ratio: 1170 / var(--alto); overflow: hidden;
   border-radius: 43px 43px 0 0;
 }
 .tel img { width: 100%; height: 100%; object-fit: cover; object-position: top; }

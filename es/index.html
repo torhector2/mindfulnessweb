@@ -206,25 +206,24 @@
       </div>
     </div>
     <div class="bloque__fotos">
-      <div class="tel tel--grande">
+      <div class="tel tel--grande" style="--alto:2280">
         <script>
         (function () {
           var h = new Date().getHours();
           var n = h >= 6 && h < 13 ? 'manana' : h >= 13 && h < 20 ? 'tarde' : 'noche';
-          // The afternoon capture (24 Oct) still shows the collection's name, «Cabeza y hombros»; the 6.0 calls the card «Afloja los hombros». Update this alt with the new capture.
           var alt = {
             manana: 'Pantalla de Inicio de Mindfulness por la mañana: una persona de espaldas mirando una montaña y la sesión «Despierta con calma», de 10 minutos',
-            tarde: 'Pantalla de Inicio de Mindfulness por la tarde, con la sesión «Cabeza y hombros», de 5 minutos',
-            noche: 'Pantalla de Inicio de Mindfulness por la noche, con la sesión «Suelta el día», con lluvia suave de fondo'
+            tarde: 'Pantalla de Inicio de Mindfulness por la tarde: una persona de espaldas frente a un valle al sol y la sesión «Afloja los hombros», de 5 minutos',
+            noche: 'Pantalla de Inicio de Mindfulness por la noche, con la sesión «Dejarse llevar» y los sonidos para dormir: lluvia, bosque, océano y fuego'
           }[n];
-          var hh = { manana: 616, tarde: 616, noche: 667 }[n];
+          var hh = 760;
           var p = '/assets/img/' + n;
           document.currentScript.insertAdjacentHTML('afterend',
             '<picture><source type="image/avif" srcset="' + p + '-390.avif 390w, ' + p + '-720.avif 720w" sizes="(min-width: 900px) 378px, 66vw">' +
             '<img src="' + p + '-390.webp" srcset="' + p + '-390.webp 390w, ' + p + '-720.webp 720w" sizes="(min-width: 900px) 378px, 66vw" width="390" height="' + hh + '" alt="' + alt + '" fetchpriority="high"></picture>');
         })();
         </script>
-        <noscript><picture><source type="image/avif" srcset="/assets/img/manana-390.avif 390w, /assets/img/manana-720.avif 720w" sizes="(min-width: 900px) 378px, 66vw"><img src="/assets/img/manana-390.webp" srcset="/assets/img/manana-390.webp 390w, /assets/img/manana-720.webp 720w" sizes="(min-width: 900px) 378px, 66vw" width="390" height="616" alt="Pantalla de Inicio de Mindfulness por la mañana: una persona de espaldas mirando una montaña y la sesión «Despierta con calma», de 10 minutos"></picture></noscript>
+        <noscript><picture><source type="image/avif" srcset="/assets/img/manana-390.avif 390w, /assets/img/manana-720.avif 720w" sizes="(min-width: 900px) 378px, 66vw"><img src="/assets/img/manana-390.webp" srcset="/assets/img/manana-390.webp 390w, /assets/img/manana-720.webp 720w" sizes="(min-width: 900px) 378px, 66vw" width="390" height="760" alt="Pantalla de Inicio de Mindfulness por la mañana: una persona de espaldas mirando una montaña y la sesión «Despierta con calma», de 10 minutos"></picture></noscript>
       </div>
     </div>
   </div>
@@ -241,15 +240,15 @@
     <div class="fila">
       <figure>
         <figcaption><strong>Mañana</strong><span>Suena el despertador y ya estás repasando todo lo que tienes pendiente.</span><span>Antes de mirar el correo, “Despierta con calma”: unos minutos para empezar el día a tu ritmo.</span></figcaption>
-        <div class="tel"><picture><source type="image/avif" srcset="/assets/img/manana-390.avif 390w, /assets/img/manana-720.avif 720w" sizes="(min-width: 900px) 318px, 62vw"><img src="/assets/img/manana-390.webp" srcset="/assets/img/manana-390.webp 390w, /assets/img/manana-720.webp 720w" sizes="(min-width: 900px) 318px, 62vw" width="390" height="616" loading="lazy" decoding="async" alt="Pantalla de Inicio de Mindfulness por la mañana: una persona de espaldas mirando una montaña y la sesión «Despierta con calma», de 10 minutos"></picture></div>
+        <div class="tel" style="--alto:2280"><picture><source type="image/avif" srcset="/assets/img/manana-390.avif 390w, /assets/img/manana-720.avif 720w" sizes="(min-width: 900px) 318px, 62vw"><img src="/assets/img/manana-390.webp" srcset="/assets/img/manana-390.webp 390w, /assets/img/manana-720.webp 720w" sizes="(min-width: 900px) 318px, 62vw" width="390" height="760" loading="lazy" decoding="async" alt="Pantalla de Inicio de Mindfulness por la mañana: una persona de espaldas mirando una montaña y la sesión «Despierta con calma», de 10 minutos"></picture></div>
       </figure>
       <figure>
         <figcaption><strong>Tarde</strong><span>Llevas horas frente a la pantalla y notas el cuello y los hombros cargados.</span><span>“Afloja los hombros”: 5 minutos para soltar la tensión del cuello sin levantarte de la silla.</span></figcaption>
-        <div class="tel"><picture><source type="image/avif" srcset="/assets/img/tarde-390.avif 390w, /assets/img/tarde-720.avif 720w" sizes="(min-width: 900px) 318px, 62vw"><img src="/assets/img/tarde-390.webp" srcset="/assets/img/tarde-390.webp 390w, /assets/img/tarde-720.webp 720w" sizes="(min-width: 900px) 318px, 62vw" width="390" height="616" loading="lazy" decoding="async" alt="Pantalla de Inicio de Mindfulness por la tarde, con la sesión «Cabeza y hombros», de 5 minutos"></picture></div>
+        <div class="tel" style="--alto:2280"><picture><source type="image/avif" srcset="/assets/img/tarde-390.avif 390w, /assets/img/tarde-720.avif 720w" sizes="(min-width: 900px) 318px, 62vw"><img src="/assets/img/tarde-390.webp" srcset="/assets/img/tarde-390.webp 390w, /assets/img/tarde-720.webp 720w" sizes="(min-width: 900px) 318px, 62vw" width="390" height="760" loading="lazy" decoding="async" alt="Pantalla de Inicio de Mindfulness por la tarde: una persona de espaldas frente a un valle al sol y la sesión «Afloja los hombros», de 5 minutos"></picture></div>
       </figure>
       <figure>
-        <figcaption><strong>Noche</strong><span>Te acuestas con sueño, pero la cabeza sigue repasando el día.</span><span>“Suelta el día”: una voz tranquila y lluvia de fondo. El sonido se apaga solo.</span></figcaption>
-        <div class="tel"><picture><source type="image/avif" srcset="/assets/img/noche-390.avif 390w, /assets/img/noche-720.avif 720w" sizes="(min-width: 900px) 318px, 62vw"><img src="/assets/img/noche-390.webp" srcset="/assets/img/noche-390.webp 390w, /assets/img/noche-720.webp 720w" sizes="(min-width: 900px) 318px, 62vw" width="390" height="667" loading="lazy" decoding="async" alt="Pantalla de Inicio de Mindfulness por la noche, con la sesión «Suelta el día», con lluvia suave de fondo"></picture></div>
+        <figcaption><strong>Noche</strong><span>Te acuestas con sueño, pero la cabeza sigue repasando el día.</span><span>“Dejarse llevar”: una voz tranquila te relaja el cuerpo, parte por parte, con lluvia de fondo si quieres. El sonido se apaga solo.</span></figcaption>
+        <div class="tel" style="--alto:2280"><picture><source type="image/avif" srcset="/assets/img/noche-390.avif 390w, /assets/img/noche-720.avif 720w" sizes="(min-width: 900px) 318px, 62vw"><img src="/assets/img/noche-390.webp" srcset="/assets/img/noche-390.webp 390w, /assets/img/noche-720.webp 720w" sizes="(min-width: 900px) 318px, 62vw" width="390" height="760" loading="lazy" decoding="async" alt="Pantalla de Inicio de Mindfulness por la noche, con la sesión «Dejarse llevar» y los sonidos para dormir: lluvia, bosque, océano y fuego"></picture></div>
       </figure>
     </div>
   </div>
