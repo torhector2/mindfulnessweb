@@ -4,13 +4,12 @@
 
 ## Facts
 
-- More than 100 voice-guided sessions, from 2 to 50 minutes; you pick the length of each session.
-- 112 guided sessions in 12 topics, and 10 collections where you pick the length.
+- Voice-guided sessions on many topics, from 2 to 50 minutes; in many of them you pick the length.
 - Sleep sessions of 10 to 50 minutes: the background sound fades out and stops by itself when you choose (when the voice ends, or 15, 30 or 45 minutes later; it can also keep playing). Background sounds: rain, ocean, forest, river, fire, white noise.
 - The home screen suggests a session for the time of day (morning, afternoon, night).
-- 12 multi-day programs of 3 to 21 days, one short session per day; "Empieza a meditar" (Start meditating) is a 5-day beginner program, about 9 minutes a day.
-- 61 techniques explained step by step (for example body scan, breathing, loving-kindness, labeling).
-- 11 exercises without voice, including breathing that follows a circle: 4-7-8, box breathing (4-4-4-4) and 5-5. The free course "Fundamentos de la respiración" (5 lessons) teaches 4-7-8 (lesson 3) and box breathing (lesson 4).
+- Short multi-day programs of about a week, one short session per day; "Empieza a meditar" (Start meditating) is a 5-day beginner program, about 9 minutes a day.
+- Techniques explained step by step (for example body scan, breathing, loving-kindness, labeling).
+- Exercises without voice, including breathing that follows a circle: 4-7-8, box breathing (4-4-4-4) and 5-5. The free course "Fundamentos de la respiración" (5 lessons) teaches 4-7-8 (lesson 3) and box breathing (lesson 4).
 - Silent meditation timer with bells.
 - Mood diary before and after each session, with a weekly view; stored in the user's iCloud.
 - Works offline for downloaded sessions; home screen widgets; optional Apple Health minutes.
@@ -29,7 +28,7 @@
 - [Ayuda](https://www.zmeditations.com/es/soporte/): short answers (free content, restoring purchases, cancelling, diary in iCloud, languages, contact)
 - [Respiración 4-7-8](https://www.zmeditations.com/es/respiracion-4-7-8/): how to do 4-7-8 breathing step by step, with a breathing guide on the page
 - [Respiración cuadrada](https://www.zmeditations.com/es/respiracion-cuadrada/): how to do box breathing step by step, with a breathing guide on the page
-- [Meditación guiada para dormir](https://www.zmeditations.com/es/meditacion-para-dormir/): the 12 sleep sessions (10 to 50 minutes), sleep sounds and auto stop
+- [Meditación guiada para dormir](https://www.zmeditations.com/es/meditacion-para-dormir/): the sleep sessions (10 to 50 minutes), sleep sounds and auto stop
 - [Guías de meditación](https://www.zmeditations.com/es/guias/): index of the guides, and how they are written (sources, dates, AI-assisted drafting reviewed by a person, no health promises)
 - [Cómo empezar a meditar](https://www.zmeditations.com/es/como-empezar-a-meditar/): beginner guide: a first 5-minute meditation in six steps, how long, what is normal, a first-week plan
 - [Respiración 4-7-8 o cuadrada](https://www.zmeditations.com/es/respiracion-4-7-8-o-cuadrada/): 4-7-8 vs box breathing side by side (rhythm, pauses, when to use each, what studies do and do not show), with both breathing guides on the page
